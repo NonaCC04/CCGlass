@@ -55,6 +55,8 @@ Windows 11 x64　·　支持多显示器　·　无需登录即可更新
 
 在安装包所在文件夹打开 PowerShell，输入 <code>Get-FileHash -Algorithm SHA256 </code>，留一个空格后把安装包拖入窗口，按回车。将结果与同一版本、同名的 <code>.sha256</code> 文件逐位对比。哈希一致说明文件与发布页提供的内容一致，Windows 仍可能提示「未知发布者」。
 
+<code>.sig</code> 是琉璃为更新包单独生成的签名，手动安装时无需打开它。0.13.4 及更早版本的更新器还不会读取这个文件。它不能替代 Windows 的发布者签名。
+
 </details>
 
 <details>
