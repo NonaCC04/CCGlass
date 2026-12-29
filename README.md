@@ -4,7 +4,7 @@
 
 **让 Windows 11 的任务栏跟随壁纸变色，随窗口状态切换。**
 
-[下载最新版本](https://github.com/NonaCC04/CCGlass/releases/latest)　·　[查看更新记录](https://github.com/NonaCC04/CCGlass/releases)　·　[快速上手](#快速上手)
+[下载最新版本](https://github.com/NonaCC04/CCGlass/releases/latest)　·　[查看更新记录](https://github.com/NonaCC04/CCGlass/releases)　·　[快速上手](#快速上手)　·　[反馈与建议](#反馈与建议)
 
 Windows 11 x64　·　支持多显示器　·　无需登录即可更新
 
@@ -31,13 +31,31 @@ Windows 11 x64　·　支持多显示器　·　无需登录即可更新
 
 ## 快速上手
 
+> [!IMPORTANT]
+> **安装或更新时，Windows 可能提示「未知发布者」。** 琉璃目前没有 Windows 信任的代码签名证书。请确认是你主动发起了安装或更新，安装包来自[本仓库的发布页](https://github.com/NonaCC04/CCGlass/releases/latest)。如果来源不明、文件名异常或校验不一致，请取消运行。无需关闭 Windows 安全防护。
+
 1. 从[最新版发布页](https://github.com/NonaCC04/CCGlass/releases/latest)下载以 `-Setup.exe` 结尾的安装包。点「浏览」选择父目录，核对自动补全的安装路径。
 2. 打开「外观」，选好屏幕和「桌面」，点「液态玻璃」或「浮光玻璃」。拖动滑杆看预览，也可以放大细节、对照系统原样。
 3. 点右上角「开启常驻」，回到桌面看实际效果。再到「场景」里，为其他窗口状态选择外观。
 
 > **想先试一下？** 开启常驻后，如果正在编辑的场景与当前场景不同，可以点「实屏预览」在任务栏上试用 30 秒。结束后恢复场景切换，编辑的参数仍会保留。
 
+## 反馈与建议
+
+想让哪种玻璃效果更自然？换壁纸、切换窗口或使用多块屏幕时，遇到了什么不顺手的地方？欢迎告诉我们，哪怕只是一个小细节。
+
+[报告 Bug](https://github.com/NonaCC04/CCGlass/issues/new?template=bug.md)　·　[提出改进建议](https://github.com/NonaCC04/CCGlass/issues/new?template=suggestion.md)　·　[查看已有反馈](https://github.com/NonaCC04/CCGlass/issues)
+
+反馈是公开的。截图或日志请先遮住用户名、私人路径和通知等个人信息。
+
 ## 常见问题
+
+<details>
+<summary><strong>手动下载后，怎样核对安装包？</strong></summary>
+
+在安装包所在文件夹打开 PowerShell，输入 <code>Get-FileHash -Algorithm SHA256 </code>，留一个空格后把安装包拖入窗口，按回车。将结果与同一版本、同名的 <code>.sha256</code> 文件逐位对比。哈希一致说明文件与发布页提供的内容一致，Windows 仍可能提示「未知发布者」。
+
+</details>
 
 <details>
 <summary><strong>可以跟随 Wallpaper Engine 动态壁纸吗？</strong></summary>
@@ -61,7 +79,7 @@ Windows 11 x64　·　支持多显示器　·　无需登录即可更新
 自动检查只查询版本。打开「更新」页，按当前安装的版本操作。
 
 - **0.13.4 起**　点「检查更新」。有新版时，点「下载更新」即可查看进度。下载校验通过后，琉璃会在原目录更新并自动打开，显示一次更新报告。
-- **0.13.3**　点「下载并更新」即可完成上述升级。
+- **0.13.3**　点「下载并更新」。下载时显示文字提示，安装完成后自动打开新版。
 - **0.13.2 及更早版本**　请按安装向导继续。若旧版无法检查更新，可直接[下载最新安装包](https://github.com/NonaCC04/CCGlass/releases/latest)，选回原安装目录。
 
 如果 Windows 提示确认运行，请核对下载来源。切换外观通常无需重启资源管理器。0.13.4 起，同目录升级会尽量复用已核验的兼容组件。如果仍需重启，琉璃会单独询问。请先保存工作并等待文件复制或移动完成，重启时桌面和任务栏会短暂消失。
@@ -70,4 +88,4 @@ Windows 11 x64　·　支持多显示器　·　无需登录即可更新
 
 ---
 
-设置界面需要 Microsoft Edge WebView2 运行时。发布页的 `.sha256` 文件可用于核对安装包。此仓库用于分发软件与更新说明，GitHub 自动生成的 Source code 压缩包仅含仓库说明。
+设置界面需要 Microsoft Edge WebView2 运行时。此仓库用于分发软件、发布说明和收集反馈。GitHub 自动生成的 Source code 压缩包中只有仓库文档和反馈模板，不含琉璃源码。
